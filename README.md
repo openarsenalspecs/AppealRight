@@ -1097,4 +1097,8 @@ Please note the following:
 For full legal details, please refer to the AGPL-3.0+ license and the project's `notice.md` file.
 
 **Open Arsenal Hub**  
-[https://gitlab.com/Roxanne_Ardary/open-arsenal-specs](https://gitlab.com/Roxanne_Ardary/open-arsenal-specs)
+[https://gitlab.com/Roxanne_Ardary/open-arsenal-specs](https://gitlab.com/Roxanne_Ardary/open-arsenal-specs)  
+
+**Catalog**  
+[Open Arsenal](https://roxanneardary.com)  
+[Specification Index](https://roxanneardary.com/wp-content/uploads/spec-index/specification-index.html)  
